@@ -27,4 +27,16 @@ Enter and submit a new password and you will be led to the last tab containing t
 
 ## Click the green "View Site" button above and see how Target was hacked on the right hand side. 
 
+** No answer needed. **
+
+## How much did the data breach cost Target?
+
+After opening the mock-up site you get a surface overview of the target-hack back in 2013. The overview consists of 3 pages. The second page informs about the damages done by the hackers and provides the answer to the question:
+
+** $300 million **
+
 # Learning Roadmap
+
+## Read the above
+
+** No answer needed. **
