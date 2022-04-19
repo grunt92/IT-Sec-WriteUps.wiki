@@ -1,4 +1,5 @@
 # Web Application Security
+*
 ## Click the green "View Site" button above and learn how to hack BookFace, TryHackMe's vulnerable social media site. 
 **No answer needed.**
 
@@ -22,7 +23,7 @@ After you start the repeater it will run for a short while and then provide the 
 Enter and submit a new password and you will be led to the last tab containing the required flag:
 
 **THM{BRUTEFORCING}**
-
+*
 # Network Security
 
 # Learning Roadmap
