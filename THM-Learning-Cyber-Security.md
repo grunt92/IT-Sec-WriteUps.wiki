@@ -1,5 +1,5 @@
 # Web Application Security
-## <p1>Click the green "View Site" button above and learn how to hack BookFace, TryHackMe's vulnerable social media site. 
+<p1>Click the green "View Site" button above and learn how to hack BookFace, TryHackMe's vulnerable social media site. 
 **No answer needed.**</p1>
 
 ## What is the username of the BookFace account you will be taking over?
