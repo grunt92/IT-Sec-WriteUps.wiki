@@ -25,4 +25,6 @@ Enter and submit a new password and you will be led to the last tab containing t
 
 # Network Security
 
+## Click the green "View Site" button above and see how Target was hacked on the right hand side. 
+
 # Learning Roadmap
