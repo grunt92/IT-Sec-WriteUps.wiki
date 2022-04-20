@@ -55,7 +55,8 @@ You can terminate the static sites by pressing the "_" button on the bottom of t
 
 **No answer needed**
 
-_This will exit the split view, but there is no button to actually terminate the sites (as far as i know_
+_This will exit the split view, but there is no button to actually terminate the sites 
+(as far as i know)_
 
 ## Join the "Extending Your Network" room to continue your learning.
 **No answer needed**
