@@ -18,3 +18,8 @@ Same procedure as the previous question. Or you can just read the article prior 
 
 ## What is each section of an IP address called?
 
+Every section of an IPv4-address can represent decimal values reaching from 0 to 255. To represent these numbers using the binary system 8 digits are required. Therefore the individual sections are called:
+
+**Octets**
+
+_Note: In IPv6 every section is encoded in hexadecimal and can represent values from 0000 to ffff or 0 to 65535. To represent this in the binary system 16 digits are required therefore the sections are called Hextets_
