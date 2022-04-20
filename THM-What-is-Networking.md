@@ -1,19 +1,13 @@
 # What is Networking
 ## What is the key term for devices that are connected together? 
-This one is rather trivial:
-
 **Network** 
 
 # What is the Internet? 
 ## Who invented the World Wide Web?
-To answer this question you can copy the question as is and submit it to a search engine of your choice.
-
 **Tim Berners-Lee**
 
 # Identifying Devices on a Network 
 ## What does the term "IP" stand for?
-Same procedure as the previous question. Or you can just read the article prior to the question.
-
 **Internet Protocol**
 
 ## What is each section of an IP address called?
@@ -30,8 +24,6 @@ Every IPv4-address consists of 4 octets every IPv6-address consists of 8 hextets
 **4**
 
 ## What does the term "MAC" stand for?
-You can answer this question by reading the information provided by THM or simply looking up MAC-Address using google or any other search engine. The answer is:
-
 **Media Access Control**
 
 ## Deploy the interactive lab using the "View Site" button and spoof your MAC address to access the site.  What is the flag?
@@ -42,14 +34,9 @@ To get the flag we have to spoof the MAC-Address. To do so we have to copy the M
 
 # Ping (ICMP)
 ## What protocol does ping use?
-You can get the answer by reading the provided information or by looking up the Ping tool.<br />
-The answer is the Internet Control Message Protocol or:
-
 **ICMP**
 
 ## What is the syntax to ping 10.10.10.10?
-The usage of ping is rather simple. By looking up the syntax of the tool or just use the provided information we can figure out that we simply have to use the ping command followed by the target ip or url. Therefore the solution is:
-
 **ping 10.10.10.10**
 
 ## What flag do you get when you ping 8.8.8.8?
