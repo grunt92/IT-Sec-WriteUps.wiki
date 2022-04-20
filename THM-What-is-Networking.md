@@ -23,3 +23,8 @@ Every section of an IPv4-address can represent decimal values reaching from 0 to
 **Octets**
 
 _Note: In IPv6 every section is encoded in hexadecimal and can represent values from 0000 to ffff or 0 to 65535. To represent this in the binary system 16 digits are required therefore the sections are called Hextets_
+
+## How many sections (in digits) does an IP address have? 
+Every IPv4-address consists of 4 octets every IPv6-address consists of 8 hextets. The question is aimed at the IPv4 standard. Therefore the answer is:
+
+**4**
