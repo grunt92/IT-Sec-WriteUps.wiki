@@ -26,6 +26,7 @@ To answer this question you have to complete a conversation using the TCP-Handsh
 8. "ACK: Okay, Goodbye"
 
 After you completed the conversation you receive the flag:
+
 **THM{TCP_CHATTER}**
 
 # UDP/IP
@@ -51,7 +52,9 @@ After the site is deployed you will see a terminal together with two input-field
 # Continue Your Learning: Extending Your Network 
 ## Terminate the static site lab deployed in tasks 3 and 5. 
 You can terminate the static sites by pressing the "_" button on the bottom of the static sites.
+
 **No answer needed**
+
 _This will exit the split view, but there is no button to actually terminate the sites (as far as i know_
 
 ## Join the "Extending Your Network" room to continue your learning.
