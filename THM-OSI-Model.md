@@ -93,6 +93,7 @@
 # Practial - OSI Game
 ## Escape the dungeon to retrieve the flag. What is the flag? 
 Deploy the game using the "View Site"-button. After the game is deployed use the arrow-keys and the spacebar to navigate the tower. Enter the doors according to the layers of the OSI-Modell in ascending order:
+
 1. Physical
 2. Data Link
 3. Network
@@ -100,6 +101,7 @@ Deploy the game using the "View Site"-button. After the game is deployed use the
 5. Session
 6. Presentation
 7. Application
+
 After entering the last door the requested flag will be shown:
 **THM{OSI_DUNGEON_ESCAPED}**
 
