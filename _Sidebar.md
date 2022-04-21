@@ -26,7 +26,7 @@ Network Security</a><br/>
 			</summary>
 			<details>
 				<summary>
-					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-What-is-Networking>What is Networking?</a>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-What-is-Networking">What is Networking?</a>
 				</summary>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-What-is-Networking#what-is-networking">What is Networking?</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-What-is-Networking#what-is-the-internet">What is the Internet?</a><br/>
