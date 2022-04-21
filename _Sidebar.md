@@ -17,7 +17,7 @@
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#web-application-security">Web Application Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#network-security">
 Network Security</a><br/>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#learning-roadmap">Learning Roadmap</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#learning-roadmap">Learning Roadmap</a>
 			</details>
 		</details>
 		<details>
@@ -47,8 +47,8 @@ Network Security</a><br/>
 			<details>
 				<summary>
 					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model">OSI Model</a>
-
-
+				</summary>
+			</details>
 
 
 
