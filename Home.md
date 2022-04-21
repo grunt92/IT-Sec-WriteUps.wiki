@@ -94,7 +94,7 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-DNS-in-detail#domain-hierarchy">Domain Hierarchy</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-DNS-in-detail#record-types">Record Types</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-DNS-in-detail#making-a-request">Making A Request</a><br/>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-DNS-in-detail#practical>Practival</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-DNS-in-detail#practical">Practival</a><br/>
 			</details>
 			<details>
 				<summary>
