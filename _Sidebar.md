@@ -8,7 +8,7 @@ Cyber Security Introduction
 </summary>
 <details>
 <summary>
-<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security">THM: Learning Cyber Security</a>
+<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security">Learning Cyber Security</a>
 </summary>
 <a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#web-application-security">Web Application Security</a><br/>
 <a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#network-security">
