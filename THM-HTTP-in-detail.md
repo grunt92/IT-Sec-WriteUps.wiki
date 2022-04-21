@@ -1,4 +1,4 @@
-# What is HTTP? (HyperText Tranfer Protocol)
+# What is HTTP? (HyperText Transfer Protocol)
 ## What does HTTP stand for?
 **HyperText Tranfer Protocol**
 
