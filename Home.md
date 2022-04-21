@@ -70,7 +70,18 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#ports-101-practical">Ports 101 (Practical)</a>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#continue-your-learning-extending-your-network">Continue Your Learning: Extending Your Network</a>
 			</details>
-					
+			<details>
+				<summary>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network">Extending Your Network</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#introduction-to-port-forwarding">Introduction to Port Forwarding</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#firewalls-101">Firewalls 101</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#practical---firewall">Practical - Firewall</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#vpn-basics">VPN Basics</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#lan-networking-devices">LAN Networking Devices</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Extending-Your-Network#practical---network-simulator">Practical - Network Simulator</a>
+			</details>
+						
 
 
 
