@@ -144,7 +144,8 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-1#an-introduction-to-shell-operators">An Introduction to Shell Operators</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-1#conclusions--summaries">Conclusions & Summaries</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-1#linux-fundamentals-part-2">Linux Fundamentals Part 2</a><br/>
-			</details><details>
+			</details>
+                        <details>
 				<summary>
 					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-2">Linux Fundamentals Part 2</a>
 				</summary>
