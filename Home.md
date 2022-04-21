@@ -60,6 +60,18 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#continue-your-learning-packets--frames">Continue Your Learning: Packets & Frames</a>
 			</details>
 				
+			<details>
+				<summary>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames">Packets & Frames</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#what-are-packets-and-frames">What Are Packets And Frames</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#tcpip-the-three-way-handshake">TCP/IP (The Three-Way Handshake)</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#practical-handshake">Practical-Handshake</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#udpip">UDP/IP</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#ports-101-practical">Ports 101 (Practical)</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames#continue-your-learning-extending-your-network">Continue Your Learning: Extending Your Network</a>
+			</details>
+					
 
 
 
