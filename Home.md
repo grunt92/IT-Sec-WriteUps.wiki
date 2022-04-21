@@ -59,7 +59,6 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#practial---osi-game">Practical - OSI Game</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#continue-your-learning-packets--frames">Continue Your Learning: Packets & Frames</a>
 			</details>
-				
 			<details>
 				<summary>
 					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Packets-&-Frames">Packets & Frames</a>
