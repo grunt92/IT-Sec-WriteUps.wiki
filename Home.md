@@ -1,6 +1,3 @@
-Welcome to the IT-Sec-WriteUps wiki!
-This repository is used for as a blog for walkthroughs regarding hacking-challenges, CTFs and so on.
-
 <details>
 	<summary>
 		<strong> Try Hack Me </strong>
@@ -51,15 +48,15 @@ Network Security</a><br/>
 				<summary>
 					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model">OSI Model</a>
 				</summary>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#what-is-the-osi-model">What is the OSI Model</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-7---application">Layer 7 - Application</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-6---presentation">Layer 6 - Presentation</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-5---session">Layer 5 - Session</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-4---transport">Layer 4 - Transport</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-3---network">Layer 3 - Network</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-2---data-link">Layer 2 - Data Link</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-1---physical">Layer 1 - Physical</a>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#practial---osi-game">Practical - OSI Game</a>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#what-is-the-osi-model">What is the OSI Model</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-7---application">Layer 7 - Application</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-6---presentation">Layer 6 - Presentation</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-5---session">Layer 5 - Session</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-4---transport">Layer 4 - Transport</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-3---network">Layer 3 - Network</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-2---data-link">Layer 2 - Data Link</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#layer-1---physical">Layer 1 - Physical</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#practial---osi-game">Practical - OSI Game</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OSI-Model#continue-your-learning-packets--frames">Continue Your Learning: Packets & Frames</a>
 			</details>
 				
@@ -72,4 +69,3 @@ Network Security</a><br/>
 
 </details>
 </details>
-
