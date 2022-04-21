@@ -5,6 +5,7 @@
 # Firewalls 101
 ## What layers of the OSI model do firewalls operate at?
 **Layer 3, Layer 4**
+
 _Note: Layer 3 = Network, Layer 4 = Transport_
 
 ## What category of firewall inspects the entire connection?
@@ -32,6 +33,7 @@ Deploy the site by clicking the "View Site"-button. After the site is deployed y
 
 ## What are the two different layers of switches? Seperate these by a comma I.e.: LayerX,LayerY
 **Layer2,Layer3**
+
 _Note Layer 2 = Data Link, Layer 3 = Network_
 
 # Practical - Network Simulator
