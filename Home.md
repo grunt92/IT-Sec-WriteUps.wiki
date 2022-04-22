@@ -173,6 +173,41 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-3#conclusions--summaries">Conclusions & Summaries</a><br/>
 			</details>
 		</details>
+		<details>
+			<summary>
+				Windows Fundamentals
+			</summary>
+			<details>
+				<summary>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1">Windows Fundamentals 1</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#introduction-to-windows">Introduction to Windows</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#windows-editions">Windows Editions</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-desktop-gui">The Desktop (GUI)</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-file-system">The File System</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-windowssystem32-folders">The Windows\System32 Folders</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#user-accounts-profiles-and-permissions">User Accounts, Profiles, and Permissions</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#user-account-control">User Account Control</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#settings-and-the-control-panel">Settings and the Control Panel</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#task-manager">Task Manager</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#conclusion">Conclusion</a><br/>
+			</details>
+			<details>
+				<summary>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2">Windows Fundamentals 2</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#introduction">Introduction</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#system-configuration">System Configuration</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#change-uac-settings">Change UAC Settings</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#computer-management">Computer Management</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#system-information">System Information</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#resource-monitor">Resource Monitor</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#command-prompt">Command Prompt</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#registry-editor">Registry Editor</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#conclusion">Conclusion</a><br/>
+			</details>
+					
+		</details>
 
 
 
