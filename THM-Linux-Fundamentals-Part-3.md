@@ -88,6 +88,12 @@ Use `cd /var/log/apache2` to get to the logs. Then use `cat access.log.1` to get
 ## What file did they access?
 **catsanddogs.jpg**
 
+# Conclusions & Summaries
+## Terminate the machine deployed in this room from task 2.
+**No answer needed**
+
+## Continue your learning in other Linux-dedicated rooms
+**No answer needed**
 
 
 
