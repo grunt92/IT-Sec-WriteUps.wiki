@@ -221,10 +221,29 @@ Network Security</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-3#volume-shadow-copy-service">Volume Shadow Copy Service</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-3#conclusion">Conclusion</a><br/>
 		</details>
-
-
-
-
-
+</details>
+<details>
+	<summary>
+		Complete Beginner
+	</summary>
+	<details>
+		<summary>
+			Complete Beginner Introduction
+		</summary>
+		<details>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial">Tutorial</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial#starting-your-first-machine">Starting your first machine</a>
+		</details>
+		<details>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec">Starting Out in Cyber Sec</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#welcome-to-tryhackme">Welcome To TryHackMe</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#offensive-security">Offensive Security</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#defensive-security">Defensive Security</a><br/>
+		</details>
+		
 </details>
 </details>
