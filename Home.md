@@ -2,7 +2,40 @@
 	<summary>
 		<strong> Try Hack Me </strong>
 	</summary>
+<details>
+	<summary>
+		Complete Beginner Path
+	</summary>
 	<details>
+		<summary>
+			Complete Beginner Introduction
+		</summary>
+		<details>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial">Tutorial</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial#starting-your-first-machine">Starting your first machine</a>
+		</details>
+		<details>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec">Starting Out in Cyber Sec</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#welcome-to-tryhackme">Welcome To TryHackMe</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#offensive-security">Offensive Security</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#defensive-security">Defensive Security</a><br/>
+		</details>
+		<details>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching">Introductory Researching</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#introduction">Introduction</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#example-research-question">Example Research Question</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#vulnerability-searching">Vulnerability Searching</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#manual-pages">Manual Pages</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#final-thoughts">Final Thoughts</a><br/>
+		</details>
+</details>
+<details>
 		<summary>
 			Pre Security Path
 		</summary>
@@ -224,37 +257,4 @@ Network Security</a><br/>
 </details>
 </details>
 
-<details>
-	<summary>
-		Complete Beginner Path
-	</summary>
-	<details>
-		<summary>
-			Complete Beginner Introduction
-		</summary>
-		<details>
-			<summary>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial">Tutorial</a>
-			</summary>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial#starting-your-first-machine">Starting your first machine</a>
-		</details>
-		<details>
-			<summary>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec">Starting Out in Cyber Sec</a>
-			</summary>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#welcome-to-tryhackme">Welcome To TryHackMe</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#offensive-security">Offensive Security</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#defensive-security">Defensive Security</a><br/>
-		</details>
-		<details>
-			<summary>
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching">Introductory Researching</a>
-			</summary>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#introduction">Introduction</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#example-research-question">Example Research Question</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#vulnerability-searching">Vulnerability Searching</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#manual-pages">Manual Pages</a><br/>
-			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#final-thoughts">Final Thoughts</a><br/>
-		</details>
-</details>
 </details>
