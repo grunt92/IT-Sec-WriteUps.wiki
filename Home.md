@@ -35,6 +35,7 @@
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#final-thoughts">Final Thoughts</a><br/>
 		</details>
 </details>
+</details>
 <details>
 		<summary>
 			Pre Security Path
