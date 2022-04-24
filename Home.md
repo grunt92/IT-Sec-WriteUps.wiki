@@ -246,6 +246,15 @@ Network Security</a><br/>
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#offensive-security">Offensive Security</a><br/>
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Starting-Out-in-Cyber-Sec#defensive-security">Defensive Security</a><br/>
 		</details>
-		
+		<detail>
+			<summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching">Introductory Researching</a>
+			</summary>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#introduction">Introduction</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#example-research-question">Example Research Question</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#vulnerability-searching">Vulnerability Searching</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#manual-pages">Manual Pages</a><br/>
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Researching#final-thoughts">Final Thoughts</a><br/>
+		</detail>
 </details>
 </details>
