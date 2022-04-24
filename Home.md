@@ -81,6 +81,24 @@
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-Fundamentals-Part-3#conclusions--summaries">Conclusions & Summaries</a><br/>
 			</details>
 		</details>
+		<details>
+			<summary>
+				Network Exploitation Basics
+			</summary>
+			<details>
+				<summary>
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking">Introductory Networking</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#introduction">Introduction</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#the-osi-model-an-overview">The OSI Model: An Overview</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#encapsulation">Encapsulation</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#networking-tools-ping">Networking Tools Ping</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#networking-tools-traceroute">Networking Tools Traceroute</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#networking-tools-whois">Networking Tools WHOIS</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#networking-tools-dig">Networking Tools Dig</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking#further-reading">Further Reading</a><br/>
+			</details>
+		</details>
 </details>
 <details>
 		<summary>
