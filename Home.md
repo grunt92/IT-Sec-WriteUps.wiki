@@ -226,7 +226,7 @@ Network Security</a><br/>
 
 <details>
 	<summary>
-		Complete Beginner
+		Complete Beginner Path
 	</summary>
 	<details>
 		<summary>
