@@ -97,7 +97,23 @@ Run `sudo nmap -sS -Pn IP`.
 **No answer needed**
 
 ## Based on the title returned to us, what do we think this port could be used for?
+Run `telnet IP 8012`on your telnet.
+
 **a backdoor**
+
+## Who could it belong to? Gathering possible usernames is an important step in enumeration.
+**Skidy**
+
+## Always keep a note of information you find during your enumeration stage, so you can refer back to it when you move on to try exploits.
+**No answer needed**
+
+# Exploiting Telnet
+## Okay, let's try and connect to this telnet port! If you get stuck, have a look at the syntax for connecting outlined above.
+**No answer needed**
+
+## Great! It's an open telnet connection! What welcome message do we receive?
+
+
 
 
 
