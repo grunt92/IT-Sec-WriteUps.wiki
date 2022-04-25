@@ -102,6 +102,7 @@ Run `telnet IP 8012`on your telnet.
 **a backdoor**
 
 ## Who could it belong to? Gathering possible usernames is an important step in enumeration.
+Run `sudo nmap -A -p 8012 IP` on the terminal.
 **Skidy**
 
 ## Always keep a note of information you find during your enumeration stage, so you can refer back to it when you move on to try exploits.
@@ -112,6 +113,21 @@ Run `telnet IP 8012`on your telnet.
 **No answer needed**
 
 ## Great! It's an open telnet connection! What welcome message do we receive?
+Run `telnet IP 8012` to get access to the backdor.
+**SKIDY'S BACKDOOR**
+
+## Let's try executing some commands, do we get return on any input we enter into the telnet session? (Y/N)
+**N**
+
+## Hmm... that's strange. Let's check to see if what we're typing is being executed as a system command.
+**No answer needed**
+
+## Start a tcpdump listener on your local machine. This starts a tcpdump listener, specifically listening for ICMP traffic, which pings operate on.
+**No answer needed**
+
+## Now, use the command "ping [local THM ip] -c 1" through the telnet session to see if we're able to execute system commands. Do we receive any pings? Note, you need to preface this with .RUN (Y/N)
+**Y**
+
 
 
 
