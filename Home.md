@@ -4,11 +4,11 @@
 	</summary>
 <details>
 	<summary>
-		Complete Beginner Path
+		&nbsp; Complete Beginner Path
 	</summary>
 	<details>
 		<summary>
-			Complete Beginner Introduction
+			&nbsp;&nbsp;&nbsp;&nbsp;Complete Beginner Introduction
 		</summary>
 		<details>
 			<summary>
