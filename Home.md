@@ -119,7 +119,25 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Nmap#practical">Practical</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Nmap#conclusion">Conclusion</a>
 			</details>
+			<details>
+				<summary> 
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services">Network Services</a>
+				</summary>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#get-connected">Get Connected</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#understanding-smb">Understanding SMB</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#enumerating-smb">Enumerating SMB</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#exploiting-smb">Exploiting SMB</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#understanding-telnet">Understanding Telnet</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#enumerating-telnet">Enumerating Telnet</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#exploiting-telnet">Exploiting Telnet</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#understanding-ftp">Understanding FTP</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#enumerating-ftp">Enumerating FTP</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#exploiting-ftp">Exploiting FTP</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services#expanding-your-knowledge">Expanding your Knowledge</a><br/>
+			</details>
+		
 		</details>
+		
 </details>
 <details>
 		<summary>
