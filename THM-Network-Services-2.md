@@ -103,7 +103,124 @@ Follow the instructions of the previous task. Eventually the bash-script will no
 
 # Enumerating SMTP
 ## First, lets run a port scan against the target machine, same as last time. What port is SMTP running on?
+Run `nmap -p- -A IP`.
 
+**25**
 
+## Okay, now we know what port we should be targeting, let's start up Metasploit. What command do we use to do this? <br/> If you would like some more help, or practice using, Metasploit, Darkstar has an amazing room on Metasploit that you can check out here:
+**msfconsole**
 
+## Let's search for the module "smtp_version", what's it's full module name?
+**auxiliary/scanner/smtp/smtp_version**
 
+## Great, now- select the module and list the options. How do we do this?
+**options**
+
+## Have a look through the options, does everything seem correct? What is the option we need to set?
+**RHOSTS**
+
+## Set that to the correct value for your target machine. Then run the exploit. What's the system mail name?
+**polosmtp.home**
+
+## What Mail Transfer Agent (MTA) is running the SMTP server? This will require some external research.
+**Postfix**
+
+## Good! We've now got a good amount of information on the target system to move onto the next stage. Let's search for the module "smtp_enum", what's it's full module name? 
+**auxiliary/scanner/smtp/smtp_enum**
+
+## We're going to be using the "top-usernames-shortlist.txt" wordlist from the Usernames subsection of seclists (/usr/share/wordlists/SecLists/Usernames if you have it installed).<br/>Seclists is an amazing collection of wordlists. If you're running Kali or Parrot you can install seclists with: "sudo apt install seclists" Alternatively, you can download the repository from here.<br/>What option do we need to set to the wordlist's path?
+**USER_FILE**
+
+## Once we've set this option, what is the other essential parameter we need to set?
+**RHOSTS**
+
+## Now, run the exploit, this may take a few minutes, so grab a cup of tea, coffee, water. Keep yourself hydrated!
+**No answer needed**
+
+## Okay! Now that's finished, what username is returned?
+**administrator**
+
+# Exploiting SMTP
+## What is the password of the user we found during our enumeration stage?
+**alejandro**
+
+## Great! Now, let's SSH into the server as the user, what is contents of smtp.txt
+Run `hydra -l administrator -P /usr/share/wordlists/rockyou.txt IP ssh`. After you have the password use `ssh administrator@IP` and the password to log in. Then use `cat smtp.txt` to get the flag.
+
+**THM{who_knew_email_servers_were_c00l?}**
+
+# Understanding MySQL
+## What type of software is MySQL?
+**relational database management system**
+
+## What language is MySQL based on?
+**SQL**
+
+## What communication model does MySQL use?
+**client-server**
+
+## What is a common application of MySQL?
+**back end database**
+
+## What major social network uses MySQL as their back-end database? This will require further research.
+**Facebook**
+
+# Enumerating MySQL
+## As always, let's start out with a port scan, so we know what port the service we're trying to attack is running on. What port is MySQL using?
+Run `nmap -A -p- IP`
+
+**3306**
+
+_Note: After you know the port of mysql or that mysql is present on the server you should run `nmap --script=mysql-enum IP` to check for valid usernames_
+
+## Good, now- we think we have a set of credentials. Let's double check that by manually connecting to the MySQL server. We can do this using the command "mysql -h [IP] -u [username] -p" 
+**No answer needed**
+
+## Okay, we know that our login credentials work. Lets quit out of this session with "exit" and launch up Metasploit.
+**No answer needed**
+
+## We're going to be using the "mysql_sql" module.<br/> Search for, select and list the options it needs. What three options do we need to set? (in descending order).
+Use `search mysql_sql` in metasploit and select it. Use `options` to get all parameters.
+
+**PASSWORD/RHOST/USERNAME**
+
+## Run the exploit. By default it will test with the "select version()" command, what result does this give you?
+Set the parameters and type in `run` to execute the module.
+
+**5.7.29-0ubuntu0.18.04.1**
+
+## Great! We know that our exploit is landing as planned. Let's try to gain some more ambitious information. Change the "sql" option to "show databases". how many databases are returned?
+Type in `set sql show databases`. Press enter an run the exploit.
+**4** 
+
+# Exploiting MySQL
+## First, let's search for and select the "mysql_schemadump" module. What's the module's full name?
+**auxiliary/scanner/mysql/mysql_schemadump** 
+
+##  Great! Now, you've done this a few times by now so I'll let you take it from here. Set the relevant options, run the exploit. What's the name of the last table that gets dumped?
+Select the mysql_schemadump module. Set the options (PASSWORD, RHOSTS and USERNAME) and run the exploit.
+
+**x$waits_global_by_latency**
+
+## Awesome, you have now dumped the tables, and column names of the whole database. But we can do one better... search for and select the "mysql_hashdump" module. What's the module's full name? 
+**auxiliary/scanner/mysql/mysql_hashdump**
+
+## Again, I'll let you take it from here. Set the relevant options, run the exploit. What non-default user stands out to you?
+Select the mysql_hashdump module. Set the options (PASSWORD, RHOSTS and USERNAME) and run the exploit.
+
+**carl**
+
+## Another user! And we have their password hash. This could be very interesting. Copy the hash string in full, like: bob:*HASH to a text file on your local machine called "hash.txt".<br/>What is the user/hash combination string?
+**carl:*EA031893AA21444B170FC2162A56978B8CEECE18**
+
+## Now, we need to crack the password! Let's try John the Ripper against it using: "john hash.txt" what is the password of the user we found? 
+**doggie**
+
+## Awesome. Password reuse is not only extremely dangerous, but extremely common. What are the chances that this user has reused their password for a different service?<br/>What's the contents of MySQL.txt
+Run `ssh carl@IP` and use "doggie" as the password when prompted. After the login use `cat MySQL.txt` to get the flag.
+
+**THM{congratulations_you_got_the_mySQL_flag}**
+
+# Further Learning
+## Congratulations! You did it!
+**No answer needed**
