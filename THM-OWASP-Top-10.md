@@ -97,5 +97,143 @@ Copy the hash and use "crackstation.net" to crack the hash.
 ## Login as the admin. What is the flag?
 **THM{Yzc2YjdkMjE5N2VjMzNhOTE3NjdiMjdl}**
 
+# [Severity 4] XML External Entity
+## Deploy the machine attached to the task
+**No answer needed**
 
+# [Severity 4] XML External Entity - eXtensible Markup Language
+## Full form of XML
+**Extensible Markup Language**
+
+## Is it compulsory to have XML prolog in XML documents?
+**no**
+
+## Can we validate XML documents against a schema?
+**yes**
+
+## How can we specify XML version and encoding in XML document?
+**XML prolog**
+
+# [Severity 4] XML External Entity - DTD
+## How do you define a new ELEMENT? 
+**!ELEMENT**
+
+## How do you define a ROOT element?
+**!DOCTYPE**
+
+## How do you define a new ENTITY?
+**!ENTITY**
+
+# [Severity 4] XML External Entity - XXE Payload
+## Try the payload mentioned in description on the website. 
+**No answer needed**
+
+# [Severity 4] XML External Entity - Exploiting
+## Try to display your own name using any payload. 
+**No answer needed**
+
+## See if you can read the /etc/passwd
+**No answer needed**
+
+## What is the name of the user in /etc/passwd
+Use the payload `<script>alert(/etc/passwd)</script>`
+
+**falcon**
+
+## Where is falcon's SSH key located?
+**/home/falcon/.ssh/id_rsa**
+
+## What are the first 18 characters for falcon's private key
+**MIIEogIBAAKCAQEA7**
+
+# [Severity 5] Broken Access Control
+## Read and understand how broken access control works.
+**No answer needed**
+
+# [Severity 5] Broken Access Control (IDOR Challenge)
+## Read and understand how IDOR works.
+**No answer needed**
+
+## Deploy the machine and go to http://MACHINE_IP - Login with the username being noot and the password test1234.
+**No answer needed**
+
+## Look at other users notes. What is the flag?
+Log in with the given credentials. Change the value of the "note"-parameter to "0" and press enter.
+
+**flag{fivefourthree}**
+
+# [Severity 6] Security Misconfiguration
+## Deploy the VM
+**No answer needed**
+
+## Hack into the webapp, and find the flag!
+Use a search engine such as google to look-up the default password for "Pensive Notes". After you find the credentials you can log in and find the flag.
+
+**thm{4b9513968fd564a87b28aa1f9d672e17}**
+
+# [Severity 7] Cross-site Scripting
+## Deploy the VM
+**No answer needed**
+
+## Navigate to http://MACHINE_IP/ in your browser and click on the "Reflected XSS" tab on the navbar; craft a reflected XSS payload that will cause a popup saying "Hello".
+Go to the machine-site and register a user-account (use something trivial such as "test:test").
+Go to the "Reflective XSS"-subsite and enter `<script>alert(Hello)</script>` and press the "Search"-button to get the answer.
+
+**ThereIsMoreToXSSThanYouThink**
+
+## On the same reflective page, craft a reflected XSS payload that will cause a popup with your machines IP address.
+Insert `<script>alert(window.location.hostname)</script>`and press the "Search"-button.
+
+**ReflectiveXss4TheWin**
+
+## Now navigate to http://MACHINE_IP/ in your browser and click on the "Stored XSS" tab on the navbar; make an account.<br/>Then add a comment and see if you can insert some of your own HTML.
+Navigate to "Stored XSS"-page. Enter `<img src=x onerror=alert(1)/>` as comment.
+
+**HTML_T4gs**
+
+## On the same page, create an alert popup box appear on the page with your document cookies.
+Enter `<img src=x onerror=alert(document.cookie) />` 
+
+**W3LL_D0N3_LVL2**
+
+## Change "XSS Playground" to "I am a hacker" by adding a comment and using Javascript.
+Insert `<script> document.getElementById("thm-title").innerHTML = "I am a hacker"; </script>`.
+
+**websites_can_be_easily_defaced_with_xss**
+
+# [Severity 8] Insecure Deserialization
+## Who developed the Tomcat application?
+**The Apache Software Foundation**
+
+## What type of attack that crashes services can be performed with insecure deserialization?
+**Denial of Service**
+
+# [Severity 8] Insecure Deserialization - Objects 
+## Select the correct term of the following statement:<br/>if a dog was sleeping, would this be:<br/>A) A State<br/>B) A Behaviour
+
+**A Behaviour**
+
+# [Severity 8] Insecure Deserialization - Deserialization 
+## What is the name of the base-2 formatting that data is sent across a network as?  
+**Binary**
+
+# [Severity 8] Insecure Deserialization - Cookies 
+## If a cookie had the path of webapp.com/login , what would the URL that the user has to visit be? 
+**webapp.com/login**
+
+## What is the acronym for the web technology that Secure cookies work over?
+**HTTPS**
+
+# [Severity 8] Insecure Deserialization - Cookies Practical 
+## 1st flag (cookie value)
+Register to the website: On the start-site, inspect the site. Look into the storage and select the "sessionID"-cookie. Copy the value and decode it using base64.
+
+**THM{good_old_base64_huh}**
+
+## 2nd flag (admin dashboard)
+In the developer tools change the user type from "user" to "admin". Refresh the site and you get the next flag.
+
+**THM{heres_the_admin_flag}**
+
+# [Severity 8] Insecure Deserialization - Code Execution 
 
