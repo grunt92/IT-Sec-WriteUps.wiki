@@ -297,6 +297,39 @@ Nmap Switches</a><br/>
 				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-HTTP-in-detail#making-requests">Making Requests</a><br/>
 			</details>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics">Burp Suite: The Basics</a>
+				</summary>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#introduction">Introduction</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-what-is-burp-suite">Getting Started | What is Burp Suite?</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-features-of-burp-community">Getting Started | Features of Burp Suite Community</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-installation">Getting Started | Installation</a></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-the-dashboard">Getting Started | The Dashboard</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-navigation">Getting Started | Navigation</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-options">Getting Started | Options</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-introduction-to-the-burp-proxy">Proxy | Introduction to the Burp Proxy</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-connecting-through-the-proxy-foxyproxy">Proxy | Connecting through the Proxy (FoxyProxy)</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-proxying-https">Proxy | Proxying HTTPS</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-the-burp-suite-browser">Proxy | The Burp Suite Browser</a><br/>
+				
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-scoping-and-targeting">Proxy | Scoping and Targeting</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-site-map-and-issue-definitions">Proxy | Site Map and Issue Definitions</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#practical-example-attack">Practical Example Attack</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#conclusion-room-conclusion">Conclusion | Room Conclusion</a>
+			</details>
 	</details>
 </details>
 <details>
