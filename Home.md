@@ -306,7 +306,7 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-what-is-burp-suite">Getting Started | What is Burp Suite?</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-features-of-burp-community">Getting Started | Features of Burp Suite Community</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-installation">Getting Started | Installation</a></br>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-installation">Getting Started | Installation</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#getting-started-the-dashboard">Getting Started | The Dashboard</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -321,7 +321,7 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-proxying-https">Proxy | Proxying HTTPS</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-the-burp-suite-browser">Proxy | The Burp Suite Browser</a><br/>
-				
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;			
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-scoping-and-targeting">Proxy | Scoping and Targeting</a><br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics#proxy-site-map-and-issue-definitions">Proxy | Site Map and Issue Definitions</a><br/>
