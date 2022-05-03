@@ -236,4 +236,6 @@ In the developer tools change the user type from "user" to "admin". Refresh the 
 **THM{heres_the_admin_flag}**
 
 # [Severity 8] Insecure Deserialization - Code Execution 
+## flag.txt
+Download the rce.py and edit the file to include your IP and the port you want to use. Execute the python-script and copy the generated payload. Start a listener using `nc -lnvp PORT`. Click on the 2nd Message: "Exchange your vim". Open the Developer tools and exchange the encoded cookie with the created payload.
 
