@@ -272,7 +272,3 @@ Download the file provided by TryHackMe. Open the textfile. You fill see that th
 ## Read the above!
 **No answer needed**
 
-
-
-**
-
