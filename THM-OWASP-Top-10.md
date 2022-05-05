@@ -237,5 +237,42 @@ In the developer tools change the user type from "user" to "admin". Refresh the 
 
 # [Severity 8] Insecure Deserialization - Code Execution 
 ## flag.txt
-Download the rce.py and edit the file to include your IP and the port you want to use. Execute the python-script and copy the generated payload. Start a listener using `nc -lnvp PORT`. Click on the 2nd Message: "Exchange your vim". Open the Developer tools and exchange the encoded cookie with the created payload.
+Download the rce.py and edit the file to include your IP and the port you want to use. Execute the python-script and copy the generated payload. Start a listener using `nc -lnvp PORT`. Click on the 2nd Message: "Exchange your vim". Open the Developer tools and exchange the encoded cookie with the created payload. Click on "Provide your feedback" and a remote shell will open. Change the directory using `cd ..` and open the file using `cat flag.txt` to get the flag.
+
+**4a69a7ff9fd68**
+
+# [Severity 9] Components With Known Vulnerabilities - Intro
+## Read above. 
+**No answer needed**
+
+# [Severity 9] Components With Known Vulnerabilities - Exploit 
+## Read the above!
+**No answer needed**
+
+# [Severity 9] Components With Known Vulnerabilities - Lab 
+## How many characters are in /etc/passwd (use wc -c /etc/passwd to get the answer) 
+Use exploit-db to find vulnerabilities regarding the bookstore webpage.
+
+__Note: Search for "Book Store" instead of "Bookstore" to find a wider variety of possible exploits__
+
+Find the exploit for a remote code execution and download the script. Run the script with the MACHINE_IP and you will get a remote shell. After the shell is established run `wc -c /etc/passwd`to get the answer.
+
+**1611**
+
+# [Severity 10] Insufficient Logging and Monitoring 
+## What IP address is the attacker using?
+Download the file provided by TryHackMe. Open the textfile. You fill see that there are multiple different logins from the same IP.
+
+**49.99.13.16**
+
+## What kind of attack is being carried out?
+**Brute Force**
+
+# What Next?
+## Read the above!
+**No answer needed**
+
+
+
+**
 
