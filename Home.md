@@ -400,6 +400,31 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Upload-Vulnerabilities#challenge">Challenge</a><br/>			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Upload-Vulnerabilities#conclusion">Conclusion</a><br/>
 			</details>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Pickle-Rick">Pickle Rick</a>
+				</summary>			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Pickle-Rick#pickle-rick">Pickle Rick</a>
+			</details>
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Cryptography
+		</summary>
+		<details>
+			<summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101">Hashing Crypto 101</a>
+			</summary>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#key-terms">Key Terms</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#what-is-a-hash-function">What is a hash function?</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#uses-for-hashing">Uses for Hashing</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#recognising-password-hashes">Recognising password hashes</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#password-cracking">Password-Cracking</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#hashing-for-integrity-checking">Hashing for integrity checking</a><br/>
+		</details>
 	</details>
 </details>
 <details>
