@@ -49,4 +49,4 @@ I cracked all hashes by using this [tool](https://hashes.com/en/decrypt/hash)
 **186c5227e24ceb60deb711f1bdc34ad9f4718ff9**
 
 ## What's the hashcat mode number for HMAC-SHA512 (key = $pass)?
-*1750**
+**1750**
