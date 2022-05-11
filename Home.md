@@ -517,7 +517,6 @@ Nmap Switches</a><br/>
 				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#conclusion">Conclusion</a><br/>
 			</details>
-	
 	</details>		
 </details>
 <details>
