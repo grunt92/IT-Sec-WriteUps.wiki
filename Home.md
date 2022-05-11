@@ -425,7 +425,25 @@ Nmap Switches</a><br/>
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#password-cracking">Password-Cracking</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hashing---Crypto-101#hashing-for-integrity-checking">Hashing for integrity checking</a><br/>
 		</details>
-	</details>
+		<details>
+			<summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper">John The Ripper</a>
+			</summary>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#john-who">John who?</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#setting-up-john-the-ripper">Setting up John the Ripper</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#wordlists">Wordlists</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-basic-hashes">Cracking Basic Hashes</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-windows-authentication-hashes">Cracking Windows Authentication Hashes</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-etcshadow-hashes">Cracking /etc/shadow Hashes</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#single-crack-mode">Single Crack Mode</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#custom-rules">Custom Rules</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-password-protected-zip-files">Cracking Password Protected Zip Files</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-password-protected-rar-archives">Cracking Password Protected RAR Archives</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#cracking-ssh-keys-with-john">Cracking SSH Keys with John</a><br/>	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-John-The-Ripper#further-reading">Further Reading</a><br/>
+		</details>
+		</details>		
 </details>
 <details>
 		<summary>
