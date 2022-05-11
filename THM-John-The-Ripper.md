@@ -54,7 +54,7 @@ Run `john --format=NT ntlm.txt --wordlist=/Path/to/wordlist.txt` and you get the
 
 # Cracking /etc/shadow Hashes
 ## What is the root password?
-Copy "root:x:0:0::/root:/bin/bash" into a "passwd"-file and "root:$6$Ha.d5nGupBm29pYr$yugXSk24ZljLTAZZagtGwpSQhb3F2DOJtnHrvk7HI2ma4GsuioHp8sm3LJiRJpKfIf7lZQ29qgtH17Q/JDpYM/:18576::::::" into a "shadow"-file.<br/>
+Copy `root:x:0:0::/root:/bin/bash` into a "passwd"-file and `root:$6$Ha.d5nGupBm29pYr$yugXSk24ZljLTAZZagtGwpSQhb3F2DOJtnHrvk7HI2ma4GsuioHp8sm3LJiRJpKfIf7lZQ29qgtH17Q/JDpYM/:18576::::::` into a "shadow"-file.<br/>
 Run `unshadow passwd shadow > hash` to create a unshadowed hash-file. Than run `john hash --wordlist=/Path/to/wordlist.txt` to get the password.
 
 **1234**
