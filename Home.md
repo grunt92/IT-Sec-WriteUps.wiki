@@ -461,7 +461,64 @@ Nmap Switches</a><br/>
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Encryption---Crypto-101#pgp-gpg-and-aes">PGP, GPG and AES</a><br/>		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Encryption---Crypto-101#the-future---quantum-computers-and-encryption">The Future - Quantum Computers and Encryption</a><br/>
 		</details>
-		</details>		
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Windows Exploitation Basics
+		</summary>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1">Windows Fundamentals 1</a>
+				</summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#introduction-to-windows">Introduction to Windows</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#windows-editions">Windows Editions</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-desktop-gui">The Desktop (GUI)</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-file-system">The File System</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#the-windowssystem32-folders">The Windows\System32 Folders</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#user-accounts-profiles-and-permissions">User Accounts, Profiles, and Permissions</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#user-account-control">User Account Control</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#settings-and-the-control-panel">Settings and the Control Panel</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#task-manager">Task Manager</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-1#conclusion">Conclusion</a><br/>
+			</details>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2">Windows Fundamentals 2</a>
+				</summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#introduction">Introduction</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#system-configuration">System Configuration</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#change-uac-settings">Change UAC Settings</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#computer-management">Computer Management</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#system-information">System Information</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#resource-monitor">Resource Monitor</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#command-prompt">Command Prompt</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#registry-editor">Registry Editor</a><br/>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Windows-Fundamentals-2#conclusion">Conclusion</a><br/>
+			</details>
+	
+	</details>		
 </details>
 <details>
 		<summary>
@@ -481,8 +538,7 @@ Nmap Switches</a><br/>
 				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#web-application-security">Web Application Security</a><br/>
 				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#network-security">
-Network Security</a><br/>
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#network-security">Network Security</a><br/>
 				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Learning-Cyber-Security#learning-roadmap">Learning Roadmap</a>
 			</details>
