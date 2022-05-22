@@ -556,6 +556,17 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#post-exploitation-with-meterpreter">Post-Exploitation with Meterpreter</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#post-exploitation-challenge">Post-Exploitation Challenge</a><br/>
 			</details>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue">Blue</a>
+				</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue#recon">Recon</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue#gain-access">Gain Access</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue#escalate">Escalate</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue#cracking">Cracking</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Blue#find-flags">Find Flags!</a><br/>
+			</details>
 	</details>		
 </details>
 <details>
