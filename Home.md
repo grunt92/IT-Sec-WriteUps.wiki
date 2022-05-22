@@ -545,6 +545,17 @@ Nmap Switches</a><br/>
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Exploitation#msfvenom">Msfvenom</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Exploitation#summary">Summary</a><br/>
 			</details>
+			<details>
+				<summary>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+					<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter">Metasploit: Meterpreter</a>
+				</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#introduction-to-meterpreter">Introduction to Meterpreter</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#meterpreter-flavors">Meterpreter Flavors</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#meterpreter-commands">Meterpreter Commands</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#post-exploitation-with-meterpreter">Post-Exploitation with Meterpreter</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Meterpreter#post-exploitation-challenge">Post-Exploitation Challenge</a><br/>
+			</details>
 	</details>		
 </details>
 <details>
