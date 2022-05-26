@@ -50,3 +50,50 @@
 **/home/user:/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin**
 
 # Cron Jobs - Wildcards
+## Read and follow along with the above.
+**No answer needed**
+
+# SUID / SGID Executables - Known Exploits
+## Read and follow along with the above.
+**No answer needed**
+
+# SUID / SGID Executables - Shared Object Injection 
+## Read and follow along with the above.
+**No answer needed**
+
+# SUID / SGID Executables - Environment Variables 
+## Read and follow along with the above.
+**No answer needed**
+
+# SUID / SGID Executables - Abusing Shell Features (#1)
+## Read and follow along with the above.
+**No answer needed**
+
+# SUID / SGID Executables - Abusing Shell Features (#2)
+## Read and follow along with the above.
+**No answer needed**
+
+# Passwords & Keys - History Files 
+## What is the full mysql command the user executed?
+**mysql -h somehost.local -uroot -ppassword123**
+
+# Password & Keys - Config Files
+## What file did you find the root user's credentials in?   
+**/etc/openvpn/auth.txt**
+
+# Passwords & Keys - SSH Keys
+## Read and follow along with the above.
+**No answer needed**
+
+# NFS
+## What is the name of the option that disables root squashing?
+**no_root_squash**
+
+# Kernel Exploits
+## Read and follow along with the above.
+**No answer needed**
+
+# Privilege Escalation Scripts
+## Experiment with all three tools, running them with different options. Do all of them identify the techniques used in this room?
+**No answer needed**
+
