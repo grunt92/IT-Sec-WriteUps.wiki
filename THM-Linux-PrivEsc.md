@@ -1,0 +1,52 @@
+# Deploy the Vulnerable Debian VM
+## Deploy the machine and login to the "user" account using SSH.
+**No answer needed**
+
+## Run the "id" command. What is the result?
+** uid=1000(user) gid=1000(user) groups=1000(user),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev)
+
+# Service Exploits
+## Read and follow along with the above.
+**No answer needed**
+
+# Weak File Permissions-Readable /etc/shadow
+## What is the root user's password hash?
+**$6$Tb/euwmK$OXA.dwMeOAcopwBl68boTG5zi65wIHsc84OWAIye5VITLLtVlaXvRDJXET..it8r.jbrlpfZeMdwD3B0fGxJI0**
+
+## What hashing algorithm was used to produce the root user's password hash?
+**sha512crypt**
+
+## What is the root user's password?
+**password123**
+
+# Weak File Permissions - Writable /etc/shadow
+## Read and follow along with the above.
+**No answer needed**
+
+# Weak File Permissions - Writable /etc/passwd 
+## Run the "id" command as the newroot user. What is the result?
+**uid=0(root) gid=0(root) groups=0(root)**
+
+# Sudo - Shell Escape Sequences
+## How many programs is "user" allowed to run via sudo? 
+**11**
+
+## One program on the list doesn't have a shell escape sequence on GTFOBins. Which is it?
+**apache2**
+
+## Consider how you might use this program with sudo to gain root privileges without a shell escape sequence.
+**No answer needed**
+
+# Sudo - Environment Variables
+## Read and follow along with the above.
+**No answer needed**
+
+# Cron Jobs - File Permissions 
+## Read and follow along with the above.
+**No answer needed**
+
+# Cron Jobs - PATH Environment Variable
+## What is the value of the PATH variable in /etc/crontab?
+**/home/user:/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin**
+
+# Cron Jobs - Wildcards
