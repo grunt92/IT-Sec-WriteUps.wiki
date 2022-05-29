@@ -638,6 +638,50 @@ Nmap Switches</a><br/>
 			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Linux-PrivEsc#privilege-escalation-scripts">Privilege Escalation Scripts</a><br/>
 		</details>
 	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Basic Computer Exploitation
+		</summary>
+		<details>
+			<summary> 
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity">Vulnversity</a>
+			</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity#deploy-the-machine">Deploy the machine</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity#reconnaissance">Reconnaissance</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity#locating-directories-using-gobuster">Locating directories using GoBuster</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity#compromise-the-webserver">Compromise the webserver</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity#privilege-escalation">Privilege Escalation</a><br/>
+		</details>
+		<details>
+			<summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Basic-Pentesting">Basic Pentesting</a>
+			</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Basic-Pentesting#web-app-testing-and-privilege-escalation">Web App Testing and Privilege Escalation</a><br/>
+		</details>
+		<details>
+			<summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi">Kenobi</a>
+			</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi#deploy-the-vulnerable-machine">Deploy the vulnerable machine</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi#enumerating-samba-for-shares">Enumerating Samba for shares</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi#gain-initial-access-with-proftpd">Gain initial access with ProFtpd</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi#privilege-escalation-with-path-variable-manipulation">Privilege Escalation with Path Variable Manipulation</a><br/>
+		</details>
+		<details>
+			<summary>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Steel-Mountain">Steel Mountain</a> 
+			</summary> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Steel-Mountain#introduction">Introduction</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Steel-Mountain#initial-access">Initial Access</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Steel-Mountain#privilege-escalation">Privilege Escalation</a><br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Steel-Mountain#access-and-escalation-without-metasploit">Access and Escalation Without Metasploit</a><br/>
+		</details>
+	</details>
 </details>
 <details>
 		<summary>
