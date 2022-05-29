@@ -5,6 +5,30 @@
 		<details>
 	<summary>
 		&nbsp;&nbsp;&nbsp;&nbsp;
+		Introduction to Cyber Security Path
+	</summary>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Introduction to Cyber Security
+		</summary>
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Introduction to Offensive Security
+		</summary>
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Introduction to Defensive Security
+		</summary>
+	</details>
+		</details>
+		<details>
+	<summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;
 		Complete Beginner Path
 	</summary>
 	<details>
