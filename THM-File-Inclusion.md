@@ -8,3 +8,6 @@
 
 # Path Traversal
 ## What function causes path traversal vulnerabilities in PHP? 
+**File_Get_Contents**
+
+# Local File Inclusion - LFI
