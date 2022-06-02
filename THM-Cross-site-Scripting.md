@@ -44,6 +44,9 @@ For level 6 submit `/images/cat.jpg" onload="alert('THM');` and you get the flag
 
 **THM{XSS_MASTER}**
 
-# 
+# Practical Example (Blind XSS)
+## What is the value of the staff-session cookie?
+For this task i had to use the Attack-Box. Just follow the instructions and use the given link to decrypt the hash.
 
+**4AB305E55955197693F01D6F8FD2D321**
 
