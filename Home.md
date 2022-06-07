@@ -256,18 +256,122 @@
 			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 			Introduction to Web Hacking
 		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Walking-An-Application">Walking an Application</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Content-Discovery">Content Discovery</a><br/> 
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Subdomain-Enumeration">Subdomain Enumeration</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Authentication-Bypass">Authentication Bypass</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-IDOR">IDOR</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-File-Inclusion">File Inclusion</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-SSRF">SSRF</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Cross-site-Scripting">Cross-site Scripting</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Command-Injection">Command Injection</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-SQL-Injection">SQL Injection</a>
 	</details>
 	<details>
 		<summary>
 			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 			Burp Suite
 		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics">Burp-Suite: The Basics</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-Repeater">Burp-Suite: Repeater</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-Intruder">Burp-Suite: Intruder</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-Other-Modules">Burp Suite: Other Modules</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-Extender">Burp Suite: Extender</a><br/>
 	</details>
 	<details>
 		<summary>
 			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 			Web Hacking Fundamentals
 		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-How-websites-work">How websites work</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-HTTP-in-detail">HTTP in detail</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics">Burp Suite: The Basics</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OWASP-Top-10">OWASP Top 10</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OWASP-Juice-Shop">OWASP Juice Shop</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Upload-Vulnerabilities">Upload Vulnerabilities</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Pickle-Rick">Pickle Rick</a><br/>
 	</details>	
+</details>
+<details>
+	<summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;
+		CompTIA Pentest+ Path
+	</summary>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Penetration Testing Tools
+		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Tutorial">Tutorial</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Nmap">Nmap</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Burp-Suite:-The-Basics">Burp Suite: The Basics</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Metasploit:-Introduction">Metasploit: Introduction</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Nessus">Nessus</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Hydra">Hydra</a><br/>
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Application-based vulnerabilities
+		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-HTTP-in-detail">HTTP in detail</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OWASP-Top-10">OWASP Top 10</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-OWASP-Juice-Shop">OWASP Juice Shop</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Vulnversity">Vulnversity</a><br/>
+	</details>
+	<details>	
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Network-based vulnerabilities
+		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Introductory-Networking">Introductory Networking</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services">Network Services</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Network-Services-2">Network Services 2</a><br/>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Kenobi">Kenobi</a><br/>
+	</details>
+	<details>
+		<summary>
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			Local-host vulnerabilities
+		</summary>
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<a href="https://github.com/grunt92/IT-Sec-WriteUps/wiki/THM-Active-Directory-Basics">Active Directory Basics</a><br/>
+	</details>
 </details>
 </details>
