@@ -56,3 +56,7 @@ Follow the instructions and login to the webserver using the previously gained c
 **1.580**
 
 # Privilege Escalation with Metasploit
+## What is the root flag?
+Use msfconsole and search for "webmin 1.580" and select the first exploit ending with "webmin_show_cgi_exec". Set the password and the username to the credentials we figured out. Set the RHOST to the IP of the tunnel-IP that was set up and SSL to false. Set the PAYLOAD to "cmd/unix/reverse". Set the LHOST of the payload to the IP of your machine and start the exploit. After the exploit is completed and a reverse-shell was established you can run `cat /root/root.txt` to get the flag.
+
+**a4b945830144bdd71908d12d902adeee**
