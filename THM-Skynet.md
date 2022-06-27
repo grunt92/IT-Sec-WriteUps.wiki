@@ -18,3 +18,6 @@ Go to the newly found directory. From there run gobuster to check for more direc
 **7ce5c2109a40f958099283600a9ae807**
 
 ## What is the root flag?
+Check your sudo privileges by running `sudo -l`. You will see that there are no privileges for your current user. In the directory of milesdyson you will see that there is a backup-directory. In the directory there is a backup.sh-file. Running `cat backup.sh` shows that the script compresses the content of the "/var/www/html"-directory into the backup.tgz-file. This seems to be a cronjob. By running `cat /etc/crontab` we confirm that the script is executed every minute by root. Unfortunately we cannot change the content of the script-file, but by using gtfo-bins you can find out that you can establish a shell by running tar with specific parameters. We can use this vulnerability in combination with the cronjob to gain access to the root-user. To do so change the directory to "/var/www/html". There you can run `echo 'echo "www-data ALL=(root) NOPASSWD: ALL" >> /etc/sudoers' > sudo.sh`, `touch "/var/www/html/--checkpoint-action=exec=sh sudo.sh"` and `touch "/var/www/html/--checkpoint=1"`. Then run `sudo su` to become root. Run `cat /root/root.txt` and get the flag.
+
+**3f0372db24753accc7179a282cd6a949**
