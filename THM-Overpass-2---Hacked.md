@@ -46,6 +46,25 @@ By looking at he source-code of we can find out that the password is salted by a
 **november16**
 
 # Attack - Get back in!
+## The attacker defaced the website. What message did they leave as a heading? 
+Deploy the machine and enter the IP into a Web-Browser.
+
+**H4ck3d by CooctusClan**
+
+## Using the information you've found previously, hack your way back in!
+To login you have to use ssh. If you try to connect to ssh using the standard port you may have an issue. If you use nmap by running `nmap -A -p IP` you will find that there is also port 2222. Connect to the service using `ssh james@IP -p 2222` and entering the password we got by cracking the hash in the last task (november16).
+
+**No answer needed**
+
+## What's the user flag?
+After establishing the ssh-connection you can get the flag by running `cat ../user.txt`.
+
+**thm{d119b4fa8c497ddb0525f7ad200e6567}**
+
+## What's the root flag?
+Move to the "/home/james"-directory and run `ls -la` and you will see that there is a ".suid_bash"-file by running this file by using `./.suid_bash -p` to become root. After this you can run `cat /root/root.txt` to get the flag.
+
+**thm{d53b2684f169360bb9606c333873144d}**
 
 
 
