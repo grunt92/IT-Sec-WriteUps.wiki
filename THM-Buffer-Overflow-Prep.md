@@ -6,7 +6,7 @@ For all tasks in this room all necessary steps are provided by THM. Therefore I 
 # oscp.exe-OVERFLOW1
 ## What is the EIP offset for OVERFLOW1? 
 **1978**
-##In byte order (e.g. \x00\x01\x02) and including the null byte \x00, what were the badchars for OVERFLOW1?
+## In byte order (e.g. \x00\x01\x02) and including the null byte \x00, what were the badchars for OVERFLOW1?
 **\x00\x07\x2e\xa0**
 
 # oscp.exe-OVERFLOW2
